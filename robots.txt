@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rochesterhillspestcontrolco.com/sitemap.xml
